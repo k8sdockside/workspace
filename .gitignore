@@ -1,0 +1,5 @@
+# Ignore all sub-repos; only track workspace files
+/*
+!/sync.sh
+!/README.md
+!/.gitignore
